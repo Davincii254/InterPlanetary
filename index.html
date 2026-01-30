@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interplanetary Weight Calculator</title>
+    <link rel="stylesheet" href="./styles.css">
+
+</head>
+<body>
+
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+
+    <div class="container">
+        <h1>🚀 Galactic Weight 🪐</h1>
+        <p>Enter your mass on Earth to see what you weigh across the solar system.</p>
+
+        <div class="input-group">
+            <label for="mass">Mass (kg)</label>
+            <input type="number" id="mass" placeholder="e.g. 70" required>
+        </div>
+
+        <div class="input-group">
+            <label for="planet">Target Planet</label>
+            <select id="planet">
+                <option value="mercury">Mercury</option>
+                <option value="venus">Venus</option>
+                <option value="earth" selected>Earth</option>
+                <option value="moon">The Moon</option>
+                <option value="mars">Mars</option>
+                <option value="jupiter">Jupiter</option>
+                <option value="saturn">Saturn</option>
+                <option value="uranus">Uranus</option>
+                <option value="neptune">Neptune</option>
+                <option value="pluto">Pluto</option>
+            </select>
+        </div>
+
+        <button onclick="calculateWeight()">Calculate Weight</button>
+
+        <div class="result-container" id="result-box">
+            <div id="planet-visual" class="planet-display earth"></div>
+            
+            <div class="text-content">
+                <h2 id="final-weight">0.00 kg</h2>
+                <p id="description">Select a planet to begin.</p>
+            </div>
+        </div>
+    </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
